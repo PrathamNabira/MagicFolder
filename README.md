@@ -75,7 +75,7 @@ You will need API keys for the AI backend:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/gauravkhati/MagicFolder.git
+git clone https://github.com/PrathamNabira/MagicFolder.git
 cd MagicFolder
 ```
 
